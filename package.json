@@ -1,0 +1,24 @@
+{
+  "name": "devops-cvishal-resume",
+  "version": "1.0.0",
+  "description": "This project is for displaying use of devops tools\r like \r AWS EC2 for hosting and processing\r Github for versioning\r Jenkins for pipeline\r Docker for package manager\r Kubernetes for Deploying\r Ansible for monitoring\r Terrafor for IaC",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chauhanvishal365/devops-cvishal-resume.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/chauhanvishal365/devops-cvishal-resume/issues"
+  },
+  "homepage": "https://github.com/chauhanvishal365/devops-cvishal-resume#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
